@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+html {
+  background-color: rgb(249 250 251);
+}
+html.dark {
+  background-color: rgb(17 24 39);
+}

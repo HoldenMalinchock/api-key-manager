@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+data/
+_fresh/
+node_modules/
+vendor/
+.git/
+.DS_Store
+*.log
